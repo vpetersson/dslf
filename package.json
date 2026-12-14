@@ -23,10 +23,10 @@
     "@tailwindcss/cli": "^4.3.5",
     "@types/bun": "latest",
     "@types/js-yaml": "^4.0.9",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-promise": "^7.3.0",
@@ -37,9 +37,9 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.3.0",
+    "@fontsource/inter": "^5.3.1",
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.6.0",
     "zod": "^4.6.7"
   }
 }
